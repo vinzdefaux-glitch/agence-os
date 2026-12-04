@@ -44,4 +44,5 @@ Le slug = nom du client en kebab-case (ex. `boulangerie-martin`).
 Sur la page projet : `Repo GitHub` = URL du repo, `Stack`, `Statut` = Design. Ajoute une ligne datée dans « Journal Claude ».
 
 ## 6. Conclure
-Résume en 3 lignes ce qui a été créé et propose l'étape suivante : `/agence:design-system`.
+Résume en 3 lignes ce qui a été créé. Rappelle à l'humain de taper `/install-github-app` dans ce repo, de choisir « Skip workflow update (configure secrets only) » puis « Create a long-lived token with your Claude subscription » : c'est ce qui active la relecture automatique des PR. Ne manipule jamais toi-même ce jeton.
+Propose ensuite l'étape suivante : `/agence:design-system`.
