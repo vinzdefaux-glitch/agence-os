@@ -1,0 +1,30 @@
+# Relecture automatique de chaque Pull Request par Claude, selon CLAUDE.md.
+name: Relecture Claude
+
+on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review]
+
+jobs:
+  review:
+    if: github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Relis la Pull Request #${{ github.event.pull_request.number }} du repo ${{ github.repository }}.
+            Référence : CLAUDE.md et docs/brief.md.
+            Vérifie : bugs, accessibilité, SEO, sécurité (aucun secret), respect du design system, fautes dans les textes, TODO oubliés.
+            Classe tes remarques : 🔴 bloquant, 🟠 à corriger, 🟢 suggestion. Écris en français.
+            Publie un seul commentaire de synthèse avec `gh pr comment`.
+          claude_args: |
+            --allowedTools "Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*)"

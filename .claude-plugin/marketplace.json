@@ -1,0 +1,14 @@
+{
+  "name": "agence-os",
+  "description": "Le système d'exploitation de l'agence : skills, agents, hooks et connexions pour produire des sites web avec Claude Code.",
+  "owner": {
+    "name": "Agence"
+  },
+  "plugins": [
+    {
+      "name": "agence",
+      "source": "./plugins/agence",
+      "description": "Process de l'agence : brief → design system → site → QA → livraison, connecté à Notion et GitHub."
+    }
+  ]
+}
