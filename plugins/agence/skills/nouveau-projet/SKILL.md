@@ -27,7 +27,7 @@ Le slug = nom du client en kebab-case (ex. `boulangerie-martin`).
 2. Installe la stack avec l'outil officiel, toujours en dernière version :
    - Vitrine : `npm create astro@latest <slug> -- --template minimal --install --git --typescript strict --yes`, puis `npx astro add tailwind --yes` et `npx astro add sitemap --yes`
    - E-commerce : `npx create-next-app@latest <slug> --ts --tailwind --eslint --app --src-dir --import-alias "@/*" --use-npm --yes`
-3. Ajoute Prettier : `npm i -D prettier` (+ `prettier-plugin-astro` pour Astro, avec un `.prettierrc` qui le déclare).
+3. Ajoute les outils de qualité : `npm i -D prettier` ; pour Astro, ajoute aussi `prettier-plugin-astro @astrojs/check typescript` (avec un `.prettierrc` qui déclare le plugin) pour que `npx astro check` fonctionne.
 4. Copie le contenu du template choisi (dossier `templates/` à côté de ce fichier) dans le projet :
    - `CLAUDE.md` → remplace les `{{...}}` par les infos du brief
    - `.claude/settings.json` → remplace `{{GITHUB_OWNER}}` par le compte GitHub de l'agence (`gh api user -q .login`)
