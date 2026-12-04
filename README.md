@@ -7,8 +7,9 @@ Le système de production de l'agence avec Claude Code : un **plugin** qui conti
 ```
 .claude-plugin/marketplace.json     ce repo est une marketplace de plugins
 plugins/agence/
-  skills/        /agence:setup-notion, nouveau-projet, design-system, brief-vers-site,
-                 qa-visuelle, seo, accessibilite, livraison (+ standards-agence, automatique)
+  skills/        /agence:setup-notion, nouveau-projet, maquette, design-system, brief-vers-site,
+                 qa-visuelle, seo, accessibilite, livraison
+                 (+ charte-luxe et standards-agence, appliquées automatiquement)
   agents/        designer-ui, dev-frontend, redacteur-seo, qa-relecteur
   hooks/         blocage des fichiers de secrets, formatage Prettier automatique
   .mcp.json      Notion (https://mcp.notion.com/mcp) et Playwright
@@ -38,7 +39,9 @@ Ensuite, dans un dossier de travail (ex. `~/Clients`), lance `claude` puis :
 
 1. `/agence:setup-notion` : crée les bases Clients, Projets et Bibliothèque (une seule fois)
 2. Remplis le brief d'un projet dans Notion
-3. `/agence:nouveau-projet Nom du projet`, puis dans le nouveau dossier : `/agence:design-system`, `/agence:brief-vers-site`, `/agence:livraison`
+3. `/agence:nouveau-projet Nom du projet`, puis dans le nouveau dossier :
+   déposer les photos du lieu dans `docs/images/` → `/agence:maquette` → validation client →
+   `/agence:design-system` → `/agence:brief-vers-site` → `/agence:livraison`
 
 ## GitHub Actions (par repo client)
 

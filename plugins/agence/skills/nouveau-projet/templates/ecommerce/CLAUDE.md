@@ -37,7 +37,9 @@ docs/                   brief, plan du site, décisions
 - Mentions légales, CGV, politique de retour et de confidentialité obligatoires avant la mise en ligne.
 
 ## Règles du projet
+- Agence de luxe pour lieux d'exception : toute décision visuelle et éditoriale suit la skill `charte-luxe`.
 - Suis les standards de l'agence (skill `standards-agence` du plugin `agence`).
+- Images du lieu : `docs/images/`. Maquettes de référence : `maquettes/`.
 - Couleurs, polices et espacements : uniquement les tokens du design system.
 - Toute décision qui dépend du client va dans la PR, section « Questions pour le client ».
 

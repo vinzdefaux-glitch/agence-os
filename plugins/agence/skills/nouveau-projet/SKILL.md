@@ -1,6 +1,6 @@
 ---
 name: nouveau-projet
-description: Démarre un nouveau projet client — lit le brief dans Notion, crée le repo GitHub, installe la stack (Astro pour une vitrine, Next.js pour un e-commerce) et la configuration Claude de l'agence.
+description: Démarre un nouveau projet de lieu d'exception — lit le brief dans Notion, crée le repo GitHub, installe la stack (Astro pour un site vitrine, Next.js pour un e-commerce) et la configuration Claude de l'agence.
 disable-model-invocation: true
 argument-hint: "[nom du projet dans Notion]"
 ---
@@ -33,6 +33,7 @@ Le slug = nom du client en kebab-case (ex. `boulangerie-martin`).
    - `.claude/settings.json` → remplace `{{GITHUB_OWNER}}` par le compte GitHub de l'agence (`gh api user -q .login`)
    - `.github/workflows/*.yml`
    - `docs/brief.md` → rempli avec le brief Notion complet
+   - crée `docs/images/` (avec un `.gitkeep`) : c'est là que vont les photos du lieu, le logo, les plans et les inspirations
    - `.env.example` s'il existe
 5. Premier commit : `chore: initialisation du projet <client>`.
 
@@ -45,4 +46,4 @@ Sur la page projet : `Repo GitHub` = URL du repo, `Stack`, `Statut` = Design. Aj
 
 ## 6. Conclure
 Résume en 3 lignes ce qui a été créé. Rappelle à l'humain de taper `/install-github-app` dans ce repo, de choisir « Skip workflow update (configure secrets only) » puis « Create a long-lived token with your Claude subscription » : c'est ce qui active la relecture automatique des PR. Ne manipule jamais toi-même ce jeton.
-Propose ensuite l'étape suivante : `/agence:design-system`.
+Dis-lui ensuite de déposer les images du client dans `docs/images/` (via le Finder, ou en les glissant directement dans Claude Code), puis propose l'étape suivante : `/agence:maquette`.

@@ -29,7 +29,9 @@ docs/                   brief, plan du site, décisions
 ```
 
 ## Règles du projet
+- Agence de luxe pour lieux d'exception : toute décision visuelle et éditoriale suit la skill `charte-luxe`.
 - Suis les standards de l'agence (skill `standards-agence` du plugin `agence`).
+- Images du lieu : `docs/images/`. Maquettes de référence : `maquettes/`.
 - Couleurs, polices et espacements : uniquement les tokens de `src/styles/global.css`.
 - Toute décision qui dépend du client va dans la PR, section « Questions pour le client ».
 

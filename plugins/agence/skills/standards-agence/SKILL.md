@@ -6,6 +6,8 @@ user-invocable: false
 
 # Standards de l'agence
 
+Positionnement : sites de luxe pour des lieux d'exception. Toute décision visuelle ou éditoriale suit la skill `charte-luxe`.
+
 ## Code
 - TypeScript strict. Pas de `any` sauf justification en commentaire.
 - Composants petits et réutilisables : `ui/` (atomes du design system), `sections/` (blocs de page), `layouts/`.
@@ -22,7 +24,8 @@ user-invocable: false
 ## Qualité minimale avant toute PR
 - Build qui passe
 - QA visuelle sur 3 largeurs
-- Lighthouse visé : Performance ≥ 90, Accessibilité ≥ 95, SEO ≥ 95
+- Lighthouse visé : Performance ≥ 90, Accessibilité ≥ 95, SEO ≥ 95, y compris avec de grandes photos (AVIF/WebP, `srcset`, lazy loading sauf hero)
+- Français et anglais par défaut, avec `hreflang` et un sélecteur de langue discret
 
 ## Sécurité
 - Aucun secret dans le code : uniquement des variables d'environnement, documentées dans `.env.example`.

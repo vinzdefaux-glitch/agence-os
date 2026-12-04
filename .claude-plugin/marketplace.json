@@ -8,7 +8,7 @@
     {
       "name": "agence",
       "source": "./plugins/agence",
-      "description": "Process de l'agence : brief → design system → site → QA → livraison, connecté à Notion et GitHub."
+      "description": "Sites de luxe pour lieux d'exception : brief → maquettes → design system → site → QA → livraison, connecté à Notion et GitHub."
     }
   ]
 }

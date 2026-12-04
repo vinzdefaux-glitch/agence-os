@@ -6,7 +6,7 @@ argument-hint: "[page précise, ou vide pour tout le site]"
 
 # Du brief au site
 
-Prérequis : `docs/brief.md` rempli et design system en place (sinon, lance d'abord `/agence:design-system`).
+Prérequis : `docs/brief.md` rempli, maquette validée dans `maquettes/` et design system en place (sinon, lance d'abord `/agence:maquette` puis `/agence:design-system`). Applique la skill `charte-luxe` : le site doit reproduire fidèlement la maquette validée.
 
 ## 1. Plan
 Établis l'arborescence : pages, sections de chaque page, appels à l'action. Écris-la dans `docs/plan-du-site.md` et montre-la à l'humain. Pour un site complet, attends sa validation avant de coder.
@@ -19,7 +19,8 @@ Si le client a fourni ses textes, utilise-les et ne fais que les ajuster pour le
 Délègue au subagent **dev-frontend** la construction, page par page, en n'utilisant que les composants du design system.
 Les sections récurrentes (hero, bénéfices, témoignages, FAQ, contact, footer) vont dans `src/components/sections/` pour être réutilisées.
 
-Images : `<Image>` d'Astro ou `next/image`, avec un `alt` descriptif. Sans visuels du client, utilise des placeholders clairement marqués `TODO-IMAGE`, jamais de photos de personnes réelles trouvées sur le web.
+Images : les photos du lieu viennent de `docs/images/`, servies avec `<Image>` d'Astro ou `next/image` (AVIF ou WebP, `srcset`, hero préchargé, `alt` évocateur). Sans photo du lieu, utilise un emplacement sobre marqué `TODO-PHOTO`, avec le cadrage attendu. N'utilise jamais une photo trouvée sur le web pour la faire passer pour le lieu.
+Langues : français et anglais par défaut (i18n natif du framework), sauf mention contraire du brief.
 
 ## 4. Vérifications
 1. `npm run build` doit passer sans erreur.

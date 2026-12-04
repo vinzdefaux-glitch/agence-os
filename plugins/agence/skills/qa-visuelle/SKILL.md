@@ -15,6 +15,7 @@ argument-hint: "[chemin de page, ex. /contact]"
    - menu mobile qui s'ouvre et se ferme, liens qui ne mènent pas à une 404
    - formulaires utilisables au clavier, focus visible
    - aucune erreur dans la console
-   - images chargées, aux bonnes proportions
+   - images chargées, aux bonnes proportions, nettes en grand format
+   - checklist de fin de la skill `charte-luxe` : le lieu domine, la retenue est respectée, rien ne fait « template »
 4. Corrige ce qui est cassé, puis revérifie.
 5. Rends un compte-rendu court : ✅ ce qui est bon, 🔧 ce qui a été corrigé, ⚠️ ce qui demande une décision humaine.

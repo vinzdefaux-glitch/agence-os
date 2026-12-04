@@ -1,11 +1,11 @@
 ---
 name: design-system
-description: Crée ou met à jour le design system d'un site client (couleurs, typographie, espacements, composants de base) à partir du brief. À utiliser avant de construire les pages, ou quand le client change son identité visuelle.
+description: Crée ou met à jour le design system d'un site client (couleurs, typographie, espacements, composants) en l'extrayant de la maquette validée. À utiliser après validation des maquettes, avant de construire les pages.
 ---
 
 # Design system du client
 
-Lis `docs/brief.md` et `CLAUDE.md`. Délègue la direction artistique au subagent **designer-ui**, puis implémente.
+Applique la skill `charte-luxe`. Lis `docs/brief.md`, `CLAUDE.md` et la maquette validée dans `maquettes/` (c'est la référence visuelle). S'il n'existe pas encore de maquette validée, arrête-toi et propose de lancer `/agence:maquette` d'abord.
 
 ## Livrables
 1. **Tokens** dans le CSS global (`src/styles/global.css`), via `@theme` de Tailwind :
@@ -20,7 +20,8 @@ Lis `docs/brief.md` et `CLAUDE.md`. Délègue la direction artistique au subagen
 - Contraste AA minimum : 4.5:1 pour le texte, 3:1 pour les grands titres et les éléments d'interface.
 - Pas de couleur codée en dur dans les composants : uniquement les tokens.
 - Mobile first.
-- Si le client n'a pas d'identité visuelle, propose 2 directions contrastées (nom, palette, polices, intention) et laisse l'humain choisir avant de coder.
+- Les tokens reprennent fidèlement la maquette validée : mêmes couleurs, mêmes polices, mêmes espacements. Ne réinvente pas la direction artistique.
+- Ajoute les composants propres aux lieux d'exception : HeroImmersif (image plein écran + titre), Galerie, BlocEditorial (texte et image asymétriques), CarteEspace (suite, salle, table), BoutonReserver persistant, SelecteurLangue (FR/EN).
 
 ## Fin
 Lance `/agence:qa-visuelle` sur `/styleguide`, puis note dans le Journal Claude de Notion que le design system est prêt à valider.
