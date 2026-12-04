@@ -23,7 +23,7 @@ Si le brief demande autre chose (WooCommerce, espace membre…), explique le com
 ## 3. Créer le projet
 Le slug = nom du client en kebab-case (ex. `boulangerie-martin`).
 
-1. Crée le dossier `../<slug>` à côté du dossier courant, ou là où l'utilisateur le demande.
+1. Crée le projet dans le dossier courant (`./<slug>`), qui est le dossier des clients, sauf si l'utilisateur demande un autre emplacement.
 2. Installe la stack avec l'outil officiel, toujours en dernière version :
    - Vitrine : `npm create astro@latest <slug> -- --template minimal --install --git --typescript strict --yes`, puis `npx astro add tailwind --yes` et `npx astro add sitemap --yes`
    - E-commerce : `npx create-next-app@latest <slug> --ts --tailwind --eslint --app --src-dir --import-alias "@/*" --use-npm --yes`

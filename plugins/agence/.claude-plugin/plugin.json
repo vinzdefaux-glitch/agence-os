@@ -1,7 +1,7 @@
 {
   "name": "agence",
   "displayName": "Agence OS",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Process de l'agence web AI native : création de projet, brief vers site, design system, SEO, accessibilité, QA visuelle et livraison.",
   "keywords": ["agence", "web", "astro", "nextjs", "notion"]
 }
